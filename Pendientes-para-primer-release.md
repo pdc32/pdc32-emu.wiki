@@ -2,7 +2,7 @@
 
 ## Emulador
 * RTC
-* Ajustar ticks de timers (14400hz)
+* [X] Ajustar ticks de timers (14400hz)
 
 ## Sitio web
 * Que es PDC32?
@@ -13,9 +13,9 @@
 * Links a los Videos de youtube
 
 ## Emulador web
-* Arrancar con la Bios reiniciada
-* Tarjeta formateada, y con los archivos
-* Alguna forma de grabar en la versión web (ej: usar local storage?)
+* [X] Arrancar con la Bios reiniciada
+* [X] Tarjeta formateada, y con los archivos
+* [ ] Alguna forma de grabar en la versión web (ej: usar local storage?)
 
 ## Documentación
 * Cómo llegar al BIOS y sus teclas
